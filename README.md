@@ -60,8 +60,9 @@ variable to its path.
 |---|---|
 | `baby_care_recommenders.ipynb` | Final notebook, executed with outputs saved: data loading, EDA, shopper simulation, five recommenders, evaluation, cold-start analysis, sample recommendations |
 | `convert_json_to_csv.py` | Converts `meta_Baby.json(.gz)` to `data/meta_Baby.csv` (list columns joined with `\|`) |
-| `slides/baby_care_recommenders_slides.pdf` | 14-slide deck for a 15-minute presentation |
-| `slides/speaker_notes.md` | Speaker notes, about one minute per slide |
+| `Slides/baby_care_recommenders_slides.pdf` | 14-slide deck for a 15-minute presentation |
+| `Slides/speaker_notes.md` | Speaker notes, about one minute per slide |
+| `baby_care_recommenders_report.pdf` | Final report (8 pages): data, method, results, limitations |
 | `requirements.txt` | Python packages (tested with Python 3.13) |
 | `data/` | Where the downloaded and converted data go (git-ignored) |
 
